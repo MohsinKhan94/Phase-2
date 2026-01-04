@@ -1,0 +1,194 @@
+C:\Users\useerr\Desktop\PHASE-2\frontend>npm run dev
+
+> frontend@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.84.60:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.6s
+ ○ Compiling /api/auth/[...all] ...
+ ✓ Compiled /api/auth/[...all] in 2.5s (980 modules)
+ GET /api/auth/get-session 200 in 4756ms
+ POST /api/auth/sign-up/email 422 in 2944ms
+ GET /api/auth/get-session 200 in 42ms
+ POST /api/auth/sign-up/email 422 in 1739ms
+ GET /api/auth/get-session 200 in 42ms
+ GET /api/auth/get-session 200 in 43ms
+ POST /api/auth/sign-up/email 422 in 230ms
+ GET /api/auth/get-session 200 in 39ms
+ POST /api/auth/sign-up/email 422 in 1282ms
+ ✓ Compiled in 288ms (730 modules)
+ GET /api/auth/get-session 200 in 563ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.4s (1242 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 2743ms
+ ✓ Compiled in 1168ms (292 modules)
+ POST /api/auth/sign-up/email 422 in 2481ms
+ POST /api/auth/sign-up/email 422 in 224ms
+ GET /api/auth/get-session 200 in 46ms
+ GET /api/auth/get-session 200 in 53ms
+ GET /api/auth/get-session 200 in 69ms
+ GET /api/auth/get-session 200 in 54ms
+ ○ Compiling / ...
+ ✓ Compiled / in 748ms (1307 modules)
+DEBUG: Full Session Object: null
+ GET / 200 in 1074ms
+ ✓ Compiled /_not-found in 371ms (1311 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 558ms
+ GET /api/auth/get-session 200 in 875ms
+ POST /api/auth/sign-up/email 422 in 1554ms
+ POST /api/auth/sign-up/email 200 in 4255ms
+2026-01-01T10:16:04.551Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 829ms
+ POST /api/auth/sign-up/email 422 in 1321ms
+2026-01-01T10:16:32.884Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 1847ms
+ POST /api/auth/sign-up/email 200 in 2679ms
+2026-01-01T10:16:41.140Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 747ms
+2026-01-01T10:16:41.873Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 695ms
+ POST /api/auth/sign-up/email 200 in 3565ms
+2026-01-01T10:17:02.966Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 1745ms
+2026-01-01T10:17:03.668Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 732ms
+2026-01-01T10:17:09.201Z ERROR [Better Auth]: relation "jwks" does not exist
+# SERVER_ERROR:  [error: relation "jwks" does not exist] {
+  length: 103,
+  severity: 'ERROR',
+  code: '42P01',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '1449',
+  routine: 'parserOpenTable'
+}
+ GET /api/auth/get-session 500 in 690ms
