@@ -185,10 +185,6 @@ PHASE-2/
 └── README.md
 \`\`\`
 
-## 🎨 Screenshots
-
-[Add screenshots of your application here]
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
